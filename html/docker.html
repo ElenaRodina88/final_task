@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Команды Docker</title>
+      <link rel="stylesheet" type="text/css" href="../css/style.css">
+      <link rel="stylesheet" type="text/css" href="../css/font-awesome.css">
+      <link rel="shortcut icon" href="../img/fav.ico" type="image/x-icon">
+      <link href="https://fonts.googleapis.com/css?family=Montserrat:700" rel="stylesheet">
+      <meta charset="utf-8">
+      <meta name="viewport" content="width=device-width, initial-scale=1">
+   </head>
+   <body>
+      <!--Card-->
+      <div class="card animated fadeIn">
+         <p class="subtitle">Команды по работе с Docker</p>
+         <h3 id="rt-0"> Управление контейнерами</h3>
+         <ul>
+            <li>docker run — создать и запустить контейнер из образа</li>
+            <li>docker ps — показать список запущенных контейнеров</li>
+            <li>docker run -dp — запустить контейнер с образом</li>
+            <li>docker restart id_контейнера — перезапустить контейнер</li>
+         </ul>
+         <h3 id="rt-1">Управление образами</h3>
+         <ul>
+            <li>docker pull <имя образа> — скачать образ из Docker Hub</li>
+            <li>docker images — показать список образов</li>
+         </ul>
+         <h3 id="rt-2">Работа с сетями и томами</h3>
+         <ul>
+            <li>docker network ls — показать созданные сети</li>
+            <li>docker volume ls — показать тома</li>
+            <li>docker network create <name> — создать сеть</li>
+         </ul>
+      </div>
+      <!--footer-->
+      <footer class="animated fadeIn">
+         <p class="location" align="center">
+            <a href="../index.html">Вернуться на главную</a>
+         </p>
+         &copy; 2024. SkyPro
+      </footer>
+   </body>
+</html>
